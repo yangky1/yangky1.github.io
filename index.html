@@ -11,7 +11,7 @@
   <title>杨凯越 · Kaiyue Yang | 学术主页</title>
   <link rel="icon" type="image/svg+xml" href="./favicon.svg">
   <link rel="stylesheet" href="./styles.css">
-  <script src="./main.js?v=37dcb7cf8ca9" defer></script>
+  <script src="./main.js?v=e1fa95e561a4" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main" data-i18n="skip">跳至正文</a>
@@ -78,17 +78,17 @@
           <p class="paper-summary" data-i18n="paperSummary">本文研究模型接近不可识别时，统计估计在最坏情况下能达到的精确渐近误差极限。在一组充分条件下，给出这一极限及达到它的估计方法，并应用于含测量误差的逻辑回归和网络模型。</p>
           <div class="research-process">
             <p class="research-process-label" data-i18n="processLabel">评论</p>
-            <p data-i18n="processQuestion">这篇文章的灵感来自我对 Fisher 信息量和经典 Cramér–Rao 下界的思考：当模型接近不可识别时，真正决定统计推断难度的可观测信息是什么？</p>
+            <p data-i18n="processQuestion">这篇文章的灵感来自我<strong>对 Fisher 信息量和经典 Cramér–Rao 下界的思考：当模型接近不可识别时，真正决定统计推断难度的可观测信息是什么？</strong></p>
             <p data-i18n="processFramework">我借助 AI 工具检索相关文献，了解到前人已经研究过目标参数与观测分布变化尺度不匹配时出现的非标准估计速率，也在一些问题中通过高斯极限实验得到了精确的局部渐近常数。在此基础上，我们希望针对一类接近不可识别的模型建立更统一的框架，尤其想弄清：在什么条件下，局部下界能够决定精确的全局渐近极小极大风险，并且存在一个估计量，在整个参数空间上统一达到这个下界及其常数？</p>
             <p>
               <span data-i18n="processExamples">我们不希望理论停留在抽象层面，于是进一步寻找并研究了两个具体实例：含测量误差的逻辑回归，以及独立重复观测下的度数平衡网络模型。</span>
               <span data-i18n="processOutcome">最终，我们用定理找出了这两个模型中区分混淆参数所需的关键信息，并算清这种混淆给目标估计带来的代价。</span>
-              <span data-i18n="processAttainment">相应结果包括最优渐近速率、精确极限常数，以及达到这些界限的估计方法。</span>
+              <span data-i18n="processAttainment">相应结果包括<strong>最优渐近速率、精确极限常数，以及达到这些界限的估计方法</strong>。</span>
             </p>
           </div>
           <div class="research-process paper-contribution">
             <p class="research-process-label" data-i18n="contributionLabel">本人贡献</p>
-            <p data-i18n="contributionText">提出研究问题与核心研究思路，确定研究方向。文献检索、定理证明与英语润色通过 AI 工具完成，证明的正确性由本人核验；导师参与论文写作方面的修改。</p>
+            <p data-i18n="contributionText">提出研究问题与<strong>核心研究思路，确定研究方向</strong>。文献检索、定理证明与英语润色通过 AI 工具完成，<strong>证明的正确性由本人核验</strong>；导师参与论文写作方面的修改。</p>
           </div>
           <div class="paper-links">
             <a href="https://arxiv.org/abs/2610.32546" target="_blank" rel="noopener noreferrer">arXiv</a>
@@ -117,13 +117,13 @@
           <p class="paper-summary" data-i18n="secondPaperSummary">本文研究多任务学习中共享低维线性表示的统计估计效率。在高斯随机效应模型下，文章建立有限尺度的信息比较，并在明确条件下刻画最优估计误差的量级；同时说明，即使不同观测设计具有相同的成对 KL 散度，其估计难度仍可能不同，且优劣排序可随共同重复次数发生反转。</p>
           <div class="research-process">
             <p class="research-process-label" data-i18n="processLabel">评论</p>
-            <p data-i18n="secondProcessQuestion">这项研究始于对第一篇文章的进一步追问：Fisher 信息究竟能在多大程度上刻画实际的统计估计难度？具体而言，即使模型在每个固定信号强度下都具有正则的局部结构，局部信息是否仍能在信号强度变化时，统一反映实际能够达到的估计精度？</p>
+            <p data-i18n="secondProcessQuestion">这项研究始于<strong>对第一篇文章的进一步追问：Fisher 信息究竟能在多大程度上刻画实际的统计估计难度？</strong>具体而言，即使模型在每个固定信号强度下都具有正则的局部结构，局部信息是否仍能在信号强度变化时，统一反映实际能够达到的估计精度？</p>
             <p data-i18n="secondProcessGeometry">带着这个问题，我选择了多任务学习中的共享低维线性表示估计。这一问题的参数空间自然是由固定维数的线性子空间组成的 Grassmann 流形，也为我将此前在黎曼几何等方面的训练与统计机器学习结合起来提供了切入点。</p>
-            <p data-i18n="secondProcessOutcome">我尤其希望弄清：如果两种观测设计具有相同的 Fisher 信息，它们是否仍可能具有不同的估计难度？为此，我们研究有限尺度下的统计可区分性，在明确条件下建立信息比较与最优估计误差之间的联系，并构造出任务数、观测数和所有成对 KL 散度均相同，但极小极大风险的排序随共同重复次数的变化而发生反转的观测设计。</p>
+            <p data-i18n="secondProcessOutcome">我尤其希望弄清：如果两种观测设计具有相同的 Fisher 信息，它们是否仍可能具有不同的估计难度？为此，我们研究<strong>有限尺度下的统计可区分性</strong>，在明确条件下建立<strong>信息比较与最优估计误差</strong>之间的联系，并构造出任务数、观测数和所有成对 KL 散度均相同，但<strong>极小极大风险的排序随共同重复次数的变化而发生反转</strong>的观测设计。</p>
           </div>
           <div class="research-process paper-contribution">
             <p class="research-process-label" data-i18n="contributionLabel">本人贡献</p>
-            <p data-i18n="secondContributionText">提出研究问题与核心研究思路，确定研究方向。文献检索、定理证明与英语润色通过 AI 工具完成，证明的正确性由本人核验。</p>
+            <p data-i18n="secondContributionText">提出研究问题与<strong>核心研究思路，确定研究方向</strong>。文献检索、定理证明与英语润色通过 AI 工具完成，<strong>证明的正确性由本人核验</strong>。</p>
           </div>
           <div class="paper-links">
             <a href="https://arxiv.org/abs/2612.16060" target="_blank" rel="noopener noreferrer">arXiv</a>
